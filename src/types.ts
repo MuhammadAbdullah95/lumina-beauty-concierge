@@ -12,6 +12,10 @@ export interface Product {
   description: string;
 }
 
+export interface CartItem extends Product {
+  quantity: number;
+}
+
 export interface Message {
   role: 'assistant' | 'user';
   content: string;
